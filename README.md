@@ -4,11 +4,11 @@
 
 **Vectorized Binary Classification in Pure NumPy — From Forward Pass to Live Gradient Descent**
 
-[![Python 3.9+](https://shields.io)](https://python.org)
-[![NumPy](https://shields.io)](https://numpy.org)
-[![Matplotlib](https://shields.io)](https://matplotlib.org)
-[![uv](https://shields.io)](https://github.com)
-[![License: MIT](https://shields.io)](LICENSE)
+[![Python 3.9+](https://shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://python.org)
+[![NumPy](https://shields.io/badge/NumPy-2.0%2B-013243?logo=numpy&logoColor=white)](https://numpy.org)
+[![Matplotlib](https://shields.io/badge/Matplotlib-3.9%2B-11557C)](https://matplotlib.org)
+[![uv](https://shields.io/badge/Built%20with-uv-DE5FE9)](https://github.com)
+[![License: MIT](https://shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 <br>
 
@@ -154,7 +154,7 @@ for epoch in range(epochs):
     y_hat = model.predict_proba(X)
 
     # 2. Compute Binary Cross-Entropy cost
-    cost = error.Cost(Y, y_hat, m)
+    cost = criterion.Cost(Y, y_hat, m)
     cost_history.append(cost)
 
     # 3. Backward pass (compute gradients)
