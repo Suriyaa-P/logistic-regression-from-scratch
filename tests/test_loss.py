@@ -24,3 +24,14 @@ class TestErrorFunction:
         print("Running Test 3: test_low_BinaryCrossEntropy")
         y,y_hat = np.array([1,0,1]) , np.array([0.1,0.9,0.0])
         assert loss.BinaryCrossEntropy(y,y_hat) == pytest.approx(np.array([ 2.30258509,2.30258509,34.53877639]),abs=1e-7)
+
+    def test_perfect_Cost(self,loss):
+        print("Running Test 4: test_perfect_Cost")
+        y,y_hat,m = np.zeros(3) , np.zeros(3) , 3
+        assert loss.Cost(y,y_hat,m) == pytest.approx(0.0,abs=1e-7)
+
+    def test_loss_Cost(self,loss):
+        print("Running Test 5: test_loss_Cost")
+        y,y_hat = np.array([1,0,1]) , np.array([0.1,0.8,0.5])
+        m = 3
+        assert loss.Cost(y,y_hat,m) == pytest.approx(1.535056728662697,abs=1e-7)
